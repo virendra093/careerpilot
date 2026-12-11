@@ -1,0 +1,6 @@
+{
+  "name": "CareerPilot",
+  "description": "CareerPilot — Strategic job-search, fresher eligibility analysis, application tracking, and career management platform for engineering graduates and job seekers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
